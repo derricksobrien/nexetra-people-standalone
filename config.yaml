@@ -1,0 +1,70 @@
+# nexetra-people — global configuration
+# Edit this file before running any stage.
+
+project:
+  name: nexetra-people
+  nudge_frequency_days: 7          # days before a person is considered overdue
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Infrastructure — Linux first, Mac Mini fallback
+# ──────────────────────────────────────────────────────────────────────────────
+servers:
+  orchestration:
+    host: ubuntu-1
+    ip: 10.0.0.200
+    user: user
+    role: "Cron scheduler, Python orchestrator, SQLite data store, Baileys bridge"
+  inference:
+    host: dgx-spark
+    ip: 10.0.0.7
+    user: gx10
+    role: "Ollama + Hermes model inference"
+    ollama_port: 11434
+  fallback_mac:
+    host: Lab-station-04
+    ip: 10.0.0.241
+    user: mac-mini-3
+    role: "OpenClaw-style long-running task monitoring (fallback only)"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# LLM / Agent settings
+# ──────────────────────────────────────────────────────────────────────────────
+llm:
+  # Hermes (adaptive drafting) — runs on DGX Spark via Ollama
+  hermes:
+    base_url: "http://10.0.0.7:11434"
+    model: "hermes3"          # change to exact tag after `ollama pull`
+    temperature: 0.7
+    max_tokens: 512
+
+  # OpenClaw (always-on reliability watchdog) — runs on ubuntu-1
+  openclaw:
+    daemon_port: 9100
+    heartbeat_interval_seconds: 60
+    alert_on_missed_nudge: true
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Channels
+# ──────────────────────────────────────────────────────────────────────────────
+channels:
+  email:
+    provider: smtp            # options: smtp | gmail_api | outlook_api
+    smtp_host: ""             # fill in e.g. smtp.gmail.com
+    smtp_port: 587
+    smtp_user: ""             # your sending address
+    smtp_password_env: "NEXETRA_SMTP_PASSWORD"   # read from env var — never hardcode
+    from_name: "Nexetra"
+    dry_run: true             # set false to actually send
+
+  whatsapp:
+    bridge_url: "http://10.0.0.200:3000"   # Baileys bridge on ubuntu-1
+    dry_run: true             # set false to actually send
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Paths
+# ──────────────────────────────────────────────────────────────────────────────
+paths:
+  registry: "data/people/registry.json"
+  threads_dir: "data/threads"
+  nudge_log: "data/nudge_log.json"
+  logs_dir: "logs"

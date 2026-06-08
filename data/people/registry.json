@@ -1,0 +1,24 @@
+{
+  "_comment": "Add each person you are pulling into the project. Run: python ingest/whatsapp_import.py, ingest/email_import.py to auto-populate last_contact from real threads.",
+  "people": [
+    {
+      "id": "person-001",
+      "name": "PLACEHOLDER — replace with real name",
+      "role": "e.g. Designer / Developer / Advisor",
+      "capabilities": ["list", "their", "skills"],
+      "project_contribution": "Brief note on what they are doing in the project",
+      "contact": {
+        "email": ["their@email.com"],
+        "whatsapp": "+44XXXXXXXXXX",
+        "zoom": "their.zoom@email.com"
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": ["core-team"],
+      "notes": ""
+    }
+  ]
+}
