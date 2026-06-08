@@ -1,8 +1,16 @@
-data/threads/pending/
+data/threads/*
+!data/threads/.gitkeep
+data/nudge_log.json
 deploy/baileys_bridge/auth_info_baileys/
 deploy/baileys_bridge/node_modules/
 venv/
 logs/
+dist/
 __pycache__/
 *.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 .env

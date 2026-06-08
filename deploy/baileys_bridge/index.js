@@ -25,6 +25,7 @@ const qrcode = require("qrcode-terminal");
 const pino = require("pino");
 
 const PORT = process.env.BRIDGE_PORT || 3000;
+const HOST = process.env.BRIDGE_HOST || "127.0.0.1";
 const AUTH_DIR = "./auth_info_baileys";
 
 const logger = pino({ level: "warn" });
@@ -100,7 +101,7 @@ connectToWhatsApp().catch((err) => {
   process.exit(1);
 });
 
-app.listen(PORT, "0.0.0.0", () => {
-  console.log(`[baileys] Bridge listening on http://0.0.0.0:${PORT}`);
+app.listen(PORT, HOST, () => {
+  console.log(`[baileys] Bridge listening on http://${HOST}:${PORT}`);
   console.log("[baileys] Waiting for WhatsApp connection…");
 });

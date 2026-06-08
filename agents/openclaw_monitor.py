@@ -132,8 +132,9 @@ class _StatusHandler(BaseHTTPRequestHandler):
 
 def _run_status_server(port: int, cfg: dict) -> None:
     _StatusHandler.cfg = cfg
-    server = HTTPServer(("0.0.0.0", port), _StatusHandler)
-    log.info("OpenClaw status endpoint: http://0.0.0.0:%d/status", port)
+    bind_host = cfg["llm"]["openclaw"].get("bind_host", "127.0.0.1")
+    server = HTTPServer((bind_host, port), _StatusHandler)
+    log.info("OpenClaw status endpoint: http://%s:%d/status", bind_host, port)
     server.serve_forever()
 
 

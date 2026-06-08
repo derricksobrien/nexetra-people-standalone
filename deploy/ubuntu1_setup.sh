@@ -45,6 +45,7 @@ echo "  Baileys bridge ready. Start with: node deploy/baileys_bridge/index.js"
 echo ""
 echo "[4/5] Creating directories…"
 mkdir -p logs data/threads/pending data/people
+touch data/threads/.gitkeep
 
 # ── 5. Cron setup ────────────────────────────────────────────────────────────
 echo ""

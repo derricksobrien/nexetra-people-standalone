@@ -75,6 +75,8 @@ python agents/openclaw_monitor.py &
 node deploy/baileys_bridge/index.js &
 ```
 
+Both services bind to `127.0.0.1` by default. Use an SSH tunnel if you need to reach them from another machine.
+
 ### 7. Dry-run the nudge cycle
 
 ```bash

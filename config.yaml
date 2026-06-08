@@ -39,6 +39,7 @@ llm:
 
   # OpenClaw (always-on reliability watchdog) — runs on ubuntu-1
   openclaw:
+    bind_host: 127.0.0.1
     daemon_port: 9100
     heartbeat_interval_seconds: 60
     alert_on_missed_nudge: true
@@ -57,7 +58,7 @@ channels:
     dry_run: true             # set false to actually send
 
   whatsapp:
-    bridge_url: "http://10.0.0.200:3000"   # Baileys bridge on ubuntu-1
+    bridge_url: "http://127.0.0.1:3000"   # Local-only Baileys bridge on ubuntu-1
     dry_run: true             # set false to actually send
 
 # ──────────────────────────────────────────────────────────────────────────────
