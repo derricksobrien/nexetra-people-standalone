@@ -12,6 +12,7 @@ Run the bridge first:
 
 import json
 import logging
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -49,9 +50,12 @@ def send_whatsapp_nudge(person: dict, draft: str, dry_run: bool | None = None) -
         return True
 
     try:
+        bridge_api_key = os.environ.get("NEXETRA_BRIDGE_API_KEY")
+        headers = {"x-api-key": bridge_api_key} if bridge_api_key else None
         resp = httpx.post(
             f"{bridge_url}/send",
             json={"to": number, "message": draft},
+            headers=headers,
             timeout=15.0,
         )
         resp.raise_for_status()

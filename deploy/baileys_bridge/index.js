@@ -26,6 +26,7 @@ const pino = require("pino");
 
 const PORT = process.env.BRIDGE_PORT || 3000;
 const HOST = process.env.BRIDGE_HOST || "127.0.0.1";
+const BRIDGE_API_KEY = process.env.NEXETRA_BRIDGE_API_KEY || "";
 const AUTH_DIR = "./auth_info_baileys";
 
 const logger = pino({ level: "warn" });
@@ -34,6 +35,13 @@ app.use(express.json());
 
 let sock = null;
 let isReady = false;
+
+function isAuthorized(req) {
+  if (!BRIDGE_API_KEY) {
+    return true;
+  }
+  return req.get("x-api-key") === BRIDGE_API_KEY;
+}
 
 // ── WhatsApp connection ─────────────────────────────────────────────────────
 async function connectToWhatsApp() {
@@ -74,6 +82,10 @@ app.get("/status", (req, res) => {
 });
 
 app.post("/send", async (req, res) => {
+  if (!isAuthorized(req)) {
+    return res.status(401).json({ error: "unauthorized" });
+  }
+
   const { to, message } = req.body || {};
   if (!to || !message) {
     return res.status(400).json({ error: "to and message are required" });
