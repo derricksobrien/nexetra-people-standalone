@@ -1,0 +1,8 @@
+data/threads/pending/
+deploy/baileys_bridge/auth_info_baileys/
+deploy/baileys_bridge/node_modules/
+venv/
+logs/
+__pycache__/
+*.pyc
+.env

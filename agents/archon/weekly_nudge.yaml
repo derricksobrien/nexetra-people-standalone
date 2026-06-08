@@ -1,0 +1,104 @@
+# agents/archon/weekly_nudge.yaml
+# ─────────────────────────────────
+# Archon deterministic workflow for the weekly nudge pipeline.
+# Reference: https://github.com/coleam00/Archon
+#
+# Run via Archon CLI on ubuntu-1:
+#   archon run agents/archon/weekly_nudge.yaml
+
+name: weekly_nudge_pipeline
+version: "1.0"
+description: >
+  Weekly nudge pipeline for Nexetra project collaborators.
+  Checks who is overdue, drafts personalised messages via Hermes on DGX Spark,
+  sends via preferred channel, and logs results.
+
+triggers:
+  - type: cron
+    schedule: "0 9 * * 1"   # Every Monday 09:00 on ubuntu-1
+  - type: manual             # Also runnable manually
+
+variables:
+  project_root: "/home/user/nexetra-people"
+  venv_python: "/home/user/nexetra-people/venv/bin/python"
+  send_mode: "true"          # Set to "false" for dry-run
+
+stages:
+
+  # ── Stage 1: Preflight ────────────────────────────────────────────────────
+  - id: preflight
+    name: "Preflight checks"
+    type: shell
+    commands:
+      - cmd: "test -f {{ project_root }}/config.yaml"
+        fail_message: "config.yaml not found"
+      - cmd: "test -f {{ project_root }}/data/people/registry.json"
+        fail_message: "people registry not found"
+      - cmd: "curl -sf http://10.0.0.7:11434/api/tags > /dev/null"
+        fail_message: "Ollama on DGX Spark (10.0.0.7) not reachable — is it running?"
+    on_failure: abort
+
+  # ── Stage 2: Ingest (optional — skipped if no new exports) ───────────────
+  - id: ingest
+    name: "Process any new comm thread exports"
+    type: shell
+    commands:
+      - cmd: >
+          for f in {{ project_root }}/data/threads/pending/*.txt; do
+            [ -f "$f" ] || continue;
+            echo "Importing $f";
+            {{ venv_python }} {{ project_root }}/ingest/whatsapp_import.py \
+              --file "$f" --person-id "$(basename $f .txt)";
+          done
+        fail_message: "Ingest step failed"
+    on_failure: continue   # non-blocking — proceed even if no pending files
+
+  # ── Stage 3: Run nudge cycle ──────────────────────────────────────────────
+  - id: nudge_cycle
+    name: "Draft and send weekly nudges"
+    type: python
+    script: "{{ project_root }}/scheduler/run_nudge_cycle.py"
+    args:
+      - "--send"
+    env:
+      NEXETRA_SMTP_PASSWORD: "{{ env.NEXETRA_SMTP_PASSWORD }}"
+    on_failure: abort
+
+  # ── Stage 4: Validate log written ─────────────────────────────────────────
+  - id: validate
+    name: "Confirm nudge log was updated"
+    type: shell
+    commands:
+      - cmd: >
+          python -c "
+          import json, sys
+          log = json.load(open('{{ project_root }}/data/nudge_log.json'))
+          if not log:
+              print('WARNING: nudge log is empty')
+          else:
+              print(f'Nudge log entries: {len(log)}')
+          "
+    on_failure: continue
+
+  # ── Stage 5: OpenClaw status check ────────────────────────────────────────
+  - id: openclaw_check
+    name: "Confirm OpenClaw monitor sees up-to-date state"
+    type: shell
+    commands:
+      - cmd: "curl -sf http://10.0.0.200:9100/status | python -m json.tool"
+        fail_message: "OpenClaw monitor not reachable — start with: python agents/openclaw_monitor.py"
+    on_failure: continue   # non-blocking — monitor may not always be running
+
+outputs:
+  - name: nudge_log
+    path: "{{ project_root }}/data/nudge_log.json"
+  - name: run_logs
+    path: "{{ project_root }}/logs/"
+
+notifications:
+  on_failure:
+    - type: log
+      message: "Weekly nudge pipeline FAILED — check {{ project_root }}/logs/"
+  on_success:
+    - type: log
+      message: "Weekly nudge pipeline completed successfully."
