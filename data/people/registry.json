@@ -1,24 +1,1212 @@
 {
-  "_comment": "Add each person you are pulling into the project. Run: python ingest/whatsapp_import.py, ingest/email_import.py to auto-populate last_contact from real threads.",
+  "_comment": "People imported from nexetrapeopledata on 2026-06-09. Use entry_template when adding new people.",
+  "entry_template": {
+    "id": "person-first-last",
+    "name": "Full Name",
+    "role": "Role / Title",
+    "capabilities": [
+      "skill-one",
+      "skill-two"
+    ],
+    "project_contribution": "How this person contributes to Nexetra.",
+    "contact": {
+      "email": [],
+      "whatsapp": "",
+      "zoom": ""
+    },
+    "preferred_channel": "email",
+    "nudge_frequency_days": 7,
+    "last_contact": null,
+    "last_nudge_sent": null,
+    "last_nudge_channel": null,
+    "tags": [
+      "core-team"
+    ],
+    "notes": ""
+  },
   "people": [
     {
-      "id": "person-001",
-      "name": "PLACEHOLDER — replace with real name",
-      "role": "e.g. Designer / Developer / Advisor",
-      "capabilities": ["list", "their", "skills"],
-      "project_contribution": "Brief note on what they are doing in the project",
+      "id": "person-derrick-sobrien",
+      "name": "Derrick So'Brien",
+      "role": "Sr. Business Program Manager | AI Product Specialist",
+      "capabilities": [
+        "Applied AI and LLMs",
+        "Azure AI Stack",
+        "Python",
+        "C#",
+        "PowerShell",
+        "SQL",
+        "ASP.NET",
+        "Program Management",
+        "Curriculum Design",
+        "Governance Frameworks",
+        "Technical Training"
+      ],
+      "project_contribution": "Kyptronix folder owner and primary Drive collaborator.",
       "contact": {
-        "email": ["their@email.com"],
-        "whatsapp": "+44XXXXXXXXXX",
-        "zoom": "their.zoom@email.com"
+        "email": [
+          "derrick.sobrien@gmail.com"
+        ],
+        "whatsapp": "",
+        "zoom": ""
       },
       "preferred_channel": "email",
       "nudge_frequency_days": 7,
       "last_contact": null,
       "last_nudge_sent": null,
       "last_nudge_channel": null,
-      "tags": ["core-team"],
-      "notes": ""
+      "tags": [
+        "core-team",
+        "imported-2026-06-09"
+      ],
+      "notes": "MCT certified; 10+ years enterprise tech; Calgary AB."
+    },
+    {
+      "id": "person-pallabb-kyptronix",
+      "name": "pallabb (Kyptronix)",
+      "role": "Kyptronix team member",
+      "capabilities": [
+        "IT",
+        "Cloud"
+      ],
+      "project_contribution": "Nexetra Drive folder owner and maintainer.",
+      "contact": {
+        "email": [
+          "pallabb.kyptronix@gmail.com"
+        ],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "drive-owner",
+        "imported-2026-06-09"
+      ],
+      "notes": "Created and maintained the Nexetra Drive folder."
+    },
+    {
+      "id": "person-kyptronix-marketing",
+      "name": "Marketing (Kyptronix)",
+      "role": "Marketing",
+      "capabilities": [
+        "Marketing",
+        "Content",
+        "SEO"
+      ],
+      "project_contribution": "Created a second Nexetra Drive folder.",
+      "contact": {
+        "email": [
+          "marketing@kyptronix.us"
+        ],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "marketing",
+        "imported-2026-06-09"
+      ],
+      "notes": "Kyptronix marketing team account."
+    },
+    {
+      "id": "person-mike-zitek",
+      "name": "Mike Zitek",
+      "role": "Trainer / Developer",
+      "capabilities": [
+        "AI-Assisted Coding",
+        "Prompt Engineering",
+        "LLMs",
+        "GitHub Copilot",
+        "Cursor",
+        "CI/CD",
+        "Software Development",
+        "Business Strategy",
+        "Marketing",
+        "Training Operations",
+        "AI Budget Optimization"
+      ],
+      "project_contribution": "Shared AI coding workshop material and collaborated on Nexetra strategy.",
+      "contact": {
+        "email": [
+          "mzitek@gmail.com"
+        ],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "training",
+        "imported-2026-06-09"
+      ],
+      "notes": "Merged records from mzitek and Mike Zitek entries."
+    },
+    {
+      "id": "person-ben-iiames",
+      "name": "Ben Iiames",
+      "role": "Principal / Contact",
+      "capabilities": [
+        "Marketing Attribution",
+        "AI/SEO",
+        "Growth Platforms",
+        "Technical Infrastructure",
+        "Software Engineering",
+        "GitHub Repository Management"
+      ],
+      "project_contribution": "Primary contact for Exhale Growth Platform and Nexetra collaboration.",
+      "contact": {
+        "email": [
+          "ben@builtmargins.com"
+        ],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "exhale",
+        "imported-2026-06-09"
+      ],
+      "notes": "Connected via Exhale Growth Platform candidate pipeline."
+    },
+    {
+      "id": "person-pooja-rane",
+      "name": "Pooja Rane",
+      "role": "Technical Candidate",
+      "capabilities": [
+        "AI/SEO",
+        "Growth Platform Development"
+      ],
+      "project_contribution": "Candidate profile shared for Exhale Growth Platform and Nexetra work.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "candidate",
+        "imported-2026-06-09"
+      ],
+      "notes": "No direct email found in source files."
+    },
+    {
+      "id": "person-oliver-song",
+      "name": "Oliver Song",
+      "role": "Technical Candidate",
+      "capabilities": [
+        "AI/SEO",
+        "Growth Platform Development"
+      ],
+      "project_contribution": "Candidate profile shared for Exhale Growth Platform and Nexetra work.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "candidate",
+        "imported-2026-06-09"
+      ],
+      "notes": "No direct email found in source files."
+    },
+    {
+      "id": "person-kimberly-pruitt",
+      "name": "Kimberly Pruitt",
+      "role": "Operations and Strategy",
+      "capabilities": [
+        "Learning Solutions",
+        "Sales Operations",
+        "Marketing Strategy",
+        "Corporate Training Proposals"
+      ],
+      "project_contribution": "Strategy and operations alignment for Nexetra operations.",
+      "contact": {
+        "email": [
+          "pruitt.kimberly@gmail.com"
+        ],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "operations",
+        "imported-2026-06-09"
+      ],
+      "notes": "Listed as Kim in metadata source."
+    },
+    {
+      "id": "person-dan-balma",
+      "name": "Dan Balma",
+      "role": "Technical Consulting and Marketing",
+      "capabilities": [
+        "AI Infrastructure",
+        "Curriculum Delivery",
+        "Python Training",
+        "Technical Consulting",
+        "Marketing"
+      ],
+      "project_contribution": "Supports Nexetra collaboration across technical and marketing streams.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "advisor",
+        "imported-2026-06-09"
+      ],
+      "notes": "No email present in source files."
+    },
+    {
+      "id": "person-salman-wade",
+      "name": "Salman Wade (Sallu)",
+      "role": "Platform Adoption and Training",
+      "capabilities": [
+        "Platform Adoption",
+        "Technical Training",
+        "AI Skills Gap Analysis"
+      ],
+      "project_contribution": "Supports remote lab coordination and platform adoption.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "training",
+        "imported-2026-06-09"
+      ],
+      "notes": "Email channel indicated but no address present in source files."
+    },
+    {
+      "id": "person-salman-syed",
+      "name": "Salman Syed",
+      "role": "AI Lab Collaborator",
+      "capabilities": [
+        "AI Lab Testing",
+        "User Feedback"
+      ],
+      "project_contribution": "Contributes to AI lab testing and feedback loops.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "zoom",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "lab",
+        "imported-2026-06-09",
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Listed with Zoom comms channel; no direct address in source files. | Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/salmsyed | Company: Microsoft"
+    },
+    {
+      "id": "person-dan-unknown",
+      "name": "Dan (last name not specified)",
+      "role": "Collaborator",
+      "capabilities": [
+        "AI Training",
+        "Coaching",
+        "Developer Tools"
+      ],
+      "project_contribution": "General AI training and coaching support.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "zoom",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "incomplete-contact",
+        "imported-2026-06-09"
+      ],
+      "notes": "No direct contact details in source files."
+    },
+    {
+      "id": "person-wade-unknown",
+      "name": "Wade (last name not specified)",
+      "role": "Collaborator",
+      "capabilities": [
+        "AI Workflows",
+        "Enterprise AI Tools"
+      ],
+      "project_contribution": "Supports enterprise AI workflow development.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "incomplete-contact",
+        "imported-2026-06-09"
+      ],
+      "notes": "Source says prefers email but no address found."
+    },
+    {
+      "id": "person-maria-rojo",
+      "name": "Maria Rojo",
+      "role": "Independent Consultant",
+      "capabilities": [
+        "Independent Consulting",
+        "Personal Branding",
+        "Podcasts",
+        "Webinars"
+      ],
+      "project_contribution": "External advisor for personal brand and outreach channels.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "advisor",
+        "imported-2026-06-09",
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "LinkedIn messaging mentioned in source; no direct addresses available. | Evidence: LinkedIn message mentions generic business topics"
+    },
+    {
+      "id": "person-andrea-ahlsen",
+      "name": "Andrea Ahlsen",
+      "role": "Cybersecurity Awareness Manager",
+      "capabilities": [
+        "Networking",
+        "Nexetra collaboration"
+      ],
+      "project_contribution": "LinkedIn sweep: scored 41.0 from Nexetra/network-related activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "imported-2026-06-10",
+        "generic-business",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions Nexetra/network topics | LinkedIn: https://www.linkedin.com/in/learningdisruptor | Company: McDonald's | Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/learningdisruptor | Company: McDonald's"
+    },
+    {
+      "id": "person-josh-cutler",
+      "name": "Josh Cutler",
+      "role": "VP of Learning and Talent Development",
+      "capabilities": [
+        "Networking",
+        "Nexetra collaboration"
+      ],
+      "project_contribution": "LinkedIn sweep: scored 19.0 from Nexetra/network-related activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "imported-2026-06-10"
+      ],
+      "notes": "Evidence: LinkedIn message mentions Nexetra/network topics | LinkedIn: https://www.linkedin.com/in/joshuaafcutler | Company: HR, Talent & Systems"
+    },
+    {
+      "id": "person-nisarg-ghiware-ng",
+      "name": "Nisarg Ghiware NG",
+      "role": "LinkedIn collaborator",
+      "capabilities": [
+        "Networking",
+        "Nexetra collaboration"
+      ],
+      "project_contribution": "LinkedIn sweep: scored 6.0 from Nexetra/network-related activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "imported-2026-06-10",
+        "generic-business",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions Nexetra/network topics | Evidence: LinkedIn message mentions generic business topics"
+    },
+    {
+      "id": "person-courtenay-schmidt",
+      "name": "Courtenay Schmidt",
+      "role": "LinkedIn collaborator",
+      "capabilities": [
+        "Networking",
+        "Nexetra collaboration"
+      ],
+      "project_contribution": "LinkedIn sweep: scored 6.0 from Nexetra/network-related activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "imported-2026-06-10"
+      ],
+      "notes": "Evidence: LinkedIn message mentions Nexetra/network topics"
+    },
+    {
+      "id": "person-bronik-pyvnyk",
+      "name": "Bronik Pyvnyk",
+      "role": "Global Delivery and Program Manager",
+      "capabilities": [
+        "Networking",
+        "Nexetra collaboration"
+      ],
+      "project_contribution": "LinkedIn sweep: scored 4.0 from Nexetra/network-related activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "imported-2026-06-10"
+      ],
+      "notes": "Evidence: LinkedIn message mentions Nexetra/network topics | LinkedIn: https://www.linkedin.com/in/bronikpyvnyk | Company: MKS Instruments"
+    },
+    {
+      "id": "person-taylor-gordon",
+      "name": "Taylor Gordon",
+      "role": "Lead AI Engineer",
+      "capabilities": [
+        "Networking",
+        "Nexetra collaboration"
+      ],
+      "project_contribution": "LinkedIn sweep: scored 4.0 from Nexetra/network-related activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "imported-2026-06-10",
+        "generic-business",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions Nexetra/network topics | LinkedIn: https://www.linkedin.com/in/tagord | Company: Geeks on Site | Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/tagord | Company: Geeks on Site"
+    },
+    {
+      "id": "person-kamil-kamel-andrzejewski",
+      "name": "Kamil Kamel Andrzejewski",
+      "role": "Senior Lecture - studia podyplomowe Cyberbezpieczeństwo i zarządzanie informacją (EY GDS)",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 15.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/kamil-kamel-andrzejewski-1307444 | Company: Wroclaw University of Economics and Business"
+    },
+    {
+      "id": "person-jeff-bogdan",
+      "name": "Jeff Bogdan",
+      "role": "Coach | Consult | Create",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 11.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/jeffbnimble | Company: Freelance"
+    },
+    {
+      "id": "person-walt-yao",
+      "name": "Walt Yao",
+      "role": "Technical Partner Manager",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 7.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/waltyao | Company: Hootsuite"
+    },
+    {
+      "id": "person-wojciech-ozimek",
+      "name": "Wojciech Ozimek",
+      "role": "Podcast host & Product Trainer",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 5.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/wojciechozimek | Company: Audio Product Academy"
+    },
+    {
+      "id": "person-mark-menges",
+      "name": "Mark Menges",
+      "role": "Freelance Instructor",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 5.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/mengesm | Company: Freelance"
+    },
+    {
+      "id": "person-santhosh-nayak",
+      "name": "SANTHOSH NAYAK",
+      "role": "LinkedIn collaborator",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 5.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics"
+    },
+    {
+      "id": "person-divya-sonawane",
+      "name": "Divya Sonawane",
+      "role": "Research Analyst",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 4.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics, LinkedIn invitation text includes generic business context | LinkedIn: https://www.linkedin.com/in/divya-sonawane-46048225b | Company: Knowledge Ridge"
+    },
+    {
+      "id": "person-qasim-ali",
+      "name": "Qasim Ali",
+      "role": "Co-Founder / CTO",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 4.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/qasim-ali-rana | Company: Stealth Startup"
+    },
+    {
+      "id": "person-rahul-ravi",
+      "name": "Rahul Ravi",
+      "role": "Software Engineer",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 4.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/rahul-ravi-39ab68ba | Company: MANNARINO"
+    },
+    {
+      "id": "person-shamsher-singh",
+      "name": "Shamsher Singh",
+      "role": "Training Manager",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 4.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/shamsher-singh-b258a0129 | Company: NetCom Learning"
+    },
+    {
+      "id": "person-blaize-stewart",
+      "name": "Blaize Stewart",
+      "role": "AVP, AI and Enterprise Architecture",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 4.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/techonfire | Company: GBLI | Global Indemnity"
+    },
+    {
+      "id": "person-zoila-feaster",
+      "name": "Zoila Feaster",
+      "role": "Sr Consultant - Logic 20/20 - Microsoft Corporation",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 3.9 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: Recommendations_Given.csv includes generic business recommendation context | LinkedIn: https://www.linkedin.com/in/zfeaster | Company: Microsoft"
+    },
+    {
+      "id": "person-andrew-mossman",
+      "name": "Andrew Mossman",
+      "role": "Account Manager",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 3.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/andrewkmossman | Company: NextGen Security"
+    },
+    {
+      "id": "person-april-antoniou",
+      "name": "April Antoniou",
+      "role": "Senior Instructional Designer / Tech Enablement",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 3.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/aprila007 | Company: Smith Seckman Reid, Inc."
+    },
+    {
+      "id": "person-dani-rippy",
+      "name": "Dani Rippy",
+      "role": "AI & Technical Upskilling Manager",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 3.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/danirippy | Company: Maximus"
+    },
+    {
+      "id": "person-pooja-rane-kadam",
+      "name": "Pooja Rane - Kadam",
+      "role": "Acquisition Editor",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 3.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/poojasrane99 | Company: Packt"
+    },
+    {
+      "id": "person-jessie-long",
+      "name": "Jessie Long",
+      "role": "Chief Executive Officer",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 3.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/jessicaegill | Company: Zero Lapse Solutions"
+    },
+    {
+      "id": "person-disha-kamra",
+      "name": "Disha Kamra",
+      "role": "Cloud Solutions Architect, Consultant and Trainer",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 3.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [
+          "dishakamra@gmail.com"
+        ],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/disha-kamra | Company: Self-employed"
+    },
+    {
+      "id": "person-ricardo-garmendia-pmp-itil",
+      "name": "Ricardo Garmendia PMP ITIL",
+      "role": "Information Technology Project Management Consultant",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 3.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [
+          "ricardo.garmendia@gmail.com"
+        ],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/ricardogarmendia | Company: NetTech"
+    },
+    {
+      "id": "person-sanjay-bhroat",
+      "name": "Sanjay Bhroat",
+      "role": "Financial Security Advisor",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 3.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/sanjay-bhroat-8423a053 | Company: Freedom 55 Financial"
+    },
+    {
+      "id": "person-saurabh-mohite",
+      "name": "Saurabh Mohite",
+      "role": "Specialist",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 3.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/saurabhsmohite | Company: CIBC Mellon"
+    },
+    {
+      "id": "person-jenny-lucas",
+      "name": "Jenny Lucas",
+      "role": "Business Solution Architect",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 3.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/jenny-lucas-2b041614 | Company: Willowglen Systems"
+    },
+    {
+      "id": "person-zena-brooks",
+      "name": "Zena Brooks",
+      "role": "Talent Acquisition Consultant",
+      "capabilities": [
+        "Business collaboration",
+        "Growth strategy"
+      ],
+      "project_contribution": "LinkedIn sweep (generic-business): scored 3.0 from generic business collaboration activity.",
+      "contact": {
+        "email": [],
+        "whatsapp": "",
+        "zoom": ""
+      },
+      "preferred_channel": "email",
+      "nudge_frequency_days": 7,
+      "last_contact": null,
+      "last_nudge_sent": null,
+      "last_nudge_channel": null,
+      "tags": [
+        "linkedin-sweep",
+        "generic-business",
+        "imported-2026-06-10",
+        "generic-business-warm-network"
+      ],
+      "notes": "Evidence: LinkedIn message mentions generic business topics | LinkedIn: https://www.linkedin.com/in/zenabrooks | Company: Agent Red Intl"
     }
   ]
 }

@@ -50,7 +50,7 @@ export NEXETRA_SMTP_PASSWORD="your-app-password"
 ### 4. Add your people
 
 Edit `data/people/registry.json`.  
-Copy the placeholder entry, fill in real names, emails, WhatsApp numbers, and capabilities.
+Use `entry_template` in that file as the canonical shape for new entries, then append each new person under `people`.
 
 ### 5. Import existing conversation history
 
@@ -65,6 +65,46 @@ python ingest/email_import.py --mbox data/threads/jane.mbox --person-id person-0
 python ingest/zoom_import.py --file data/threads/zoom_2026-06-01.txt --person-id person-001
 ```
 
+### 5b. Import people from CSV files (nexetrapeopledata)
+
+```bash
+# Preview changes only
+python ingest/contacts_csv_import.py
+
+# Apply changes to data/people/registry.json
+python ingest/contacts_csv_import.py --apply
+```
+
+### 5c. Sweep LinkedIn export for Nexetra/network collaborators
+
+```bash
+# Preview additions from LinkedIn export folder
+python ingest/linkedin_sweep_import.py
+
+# Apply additions to data/people/registry.json
+python ingest/linkedin_sweep_import.py --apply
+```
+
+### 5d. Sweep LinkedIn export for generic business collaborators
+
+```bash
+# Preview additions from non-Nexetra business topics (e.g., Built Margins / Exhale)
+python ingest/linkedin_sweep_import.py --category generic-business
+
+# Apply additions/updates to data/people/registry.json
+python ingest/linkedin_sweep_import.py --category generic-business --apply
+```
+
+### 5e. Second-pass warm network sweep (broader threshold)
+
+```bash
+# Preview broader warm-network cohort at lower score threshold
+python ingest/linkedin_sweep_import.py --category generic-business --min-score 3.0 --tag-group generic-business-warm-network
+
+# Apply warm-network cohort updates to data/people/registry.json
+python ingest/linkedin_sweep_import.py --category generic-business --min-score 3.0 --tag-group generic-business-warm-network --apply
+```
+
 ### 6. Start supporting services
 
 ```bash
@@ -77,9 +117,12 @@ node deploy/baileys_bridge/index.js &
 
 Both services bind to `127.0.0.1` by default. Use an SSH tunnel if you need to reach them from another machine.
 
-### 7. Dry-run the nudge cycle
+### 7. Inspect status or dry-run the nudge cycle
 
 ```bash
+python scheduler/run_nudge_cycle.py --status
+# Read-only summary: overdue counts, registry size, and overdue people.
+
 python scheduler/run_nudge_cycle.py
 # Review drafts in the terminal output — nothing is sent yet.
 ```
