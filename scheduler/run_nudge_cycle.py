@@ -61,6 +61,32 @@ def _update_last_nudge(person_id: str, channel: str) -> None:
     REGISTRY_PATH.write_text(json.dumps(registry, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
+def _status_report(person_id_filter: str | None = None) -> dict:
+    cfg = yaml.safe_load(CONFIG_PATH.read_text(encoding="utf-8"))
+    registry = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
+    overdue = _overdue_people(cfg)
+
+    if person_id_filter:
+        overdue = [p for p in overdue if p["id"] == person_id_filter]
+
+    return {
+        "status": "ok",
+        "project": cfg["project"]["name"],
+        "checked_at": datetime.now(timezone.utc).isoformat(),
+        "people_count": len(registry.get("people", [])),
+        "overdue_count": len(overdue),
+        "overdue_people": [
+            {
+                "id": person["id"],
+                "name": person["name"],
+                "days_overdue": person.get("_days_overdue"),
+                "preferred_channel": person.get("preferred_channel", "email"),
+            }
+            for person in overdue
+        ],
+    }
+
+
 def run_cycle(send: bool = False, person_id_filter: str | None = None) -> int:
     """
     Run one nudge cycle.
@@ -122,8 +148,14 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Run weekly nudge cycle")
     parser.add_argument("--send", action="store_true",
                         help="Actually send messages (default: dry-run)")
+    parser.add_argument("--status", action="store_true",
+                        help="Print a read-only status summary and exit")
     parser.add_argument("--person-id", help="Limit to a single person by registry ID")
     args = parser.parse_args()
+
+    if args.status:
+        print(json.dumps(_status_report(person_id_filter=args.person_id), indent=2))
+        sys.exit(0)
 
     count = run_cycle(send=args.send, person_id_filter=args.person_id)
     sys.exit(0 if count >= 0 else 1)

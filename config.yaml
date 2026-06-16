@@ -50,9 +50,9 @@ llm:
 channels:
   email:
     provider: smtp            # options: smtp | gmail_api | outlook_api
-    smtp_host: ""             # fill in e.g. smtp.gmail.com
+    smtp_host: "smtp.gmail.com"
     smtp_port: 587
-    smtp_user: ""             # your sending address
+    smtp_user: "derrick.sobrien@gmail.com"
     smtp_password_env: "NEXETRA_SMTP_PASSWORD"   # read from env var — never hardcode
     from_name: "Nexetra"
     dry_run: true             # set false to actually send

@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "person_id": "person-001",
+    "channel": "email",
+    "dry_run": true,
+    "date": "2026-06-09T07:14:04.391679+00:00",
+    "draft_preview": "[DRAFT FAILED] Hi PLACEHOLDER — replace with real name, checking in on progress — what's your status this week?"
+  }
+]
