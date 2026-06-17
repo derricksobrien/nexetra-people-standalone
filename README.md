@@ -20,6 +20,40 @@ sent via email or WhatsApp. The **OpenClaw** monitor runs always-on to catch mis
 
 ## Quick start
 
+### Standalone clone setup (portable)
+
+After cloning on a new workstation:
+
+```bash
+python -m venv .venv
+```
+
+Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+Linux/macOS:
+
+```bash
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Set your SMTP password env var (never commit secrets):
+
+```bash
+export NEXETRA_SMTP_PASSWORD="your-app-password"
+```
+
+Windows PowerShell equivalent:
+
+```powershell
+$env:NEXETRA_SMTP_PASSWORD = "your-app-password"
+```
+
 ### 1. Deploy to ubuntu-1
 
 ```bash
